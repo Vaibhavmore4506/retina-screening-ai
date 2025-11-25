@@ -1,0 +1,11 @@
+backend/app/venv/
+venv/
+frontend/node_modules/
+node_modules/
+backend/app/uploaded_repo/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+.env
+.vscode/
